@@ -1,3 +1,3 @@
 # Alcance del Proyecto
 
-[Entrega #1](es/entrega-1)
+[Entrega #1](entrega-1)
