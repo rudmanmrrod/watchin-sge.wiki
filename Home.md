@@ -1,4 +1,4 @@
-Welcome to the watchin-crm wiki!
+Welcome to the watchin-sge wiki!
 
 [Español](es)
 
