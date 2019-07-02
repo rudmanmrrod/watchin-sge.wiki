@@ -1,0 +1,20 @@
+
+
+
+api/auth/ ^users/resend/?$ [name='user-activate-resend']
+
+api/auth/ ^ ^users\.(?P<format>[a-z0-9]+)/?$ [name='user-list']
+api/auth/ ^ ^users/change_username/$ [name='user-change-username']
+api/auth/ ^ ^users/change_username\.(?P<format>[a-z0-9]+)/?$ [name='user-change-username']
+api/auth/ ^ ^users/confirm/$ [name='user-confirm']
+api/auth/ ^ ^users/confirm\.(?P<format>[a-z0-9]+)/?$ [name='user-confirm']
+api/auth/ ^ ^users/me/$ [name='user-me']
+api/auth/ ^ ^users/me\.(?P<format>[a-z0-9]+)/?$ [name='user-me']
+api/auth/ ^ ^users/(?P<pk>[^/.]+)/$ [name='user-detail']
+api/auth/ ^ ^users/(?P<pk>[^/.]+)\.(?P<format>[a-z0-9]+)/?$ [name='user-detail']
+api/auth/ ^ ^$ [name='api-root']
+api/auth/ ^ ^\.(?P<format>[a-z0-9]+)/?$ [name='api-root']
+api/utils/
+
+
+eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNTYyMDc2ODcxLCJqdGkiOiI0NWIwNThlMThjYzc0N2U3OGM3ODIyZjMwYTVkMWU3NSIsInVzZXJfaWQiOjF9.z_0RfQo6iqHk_hnKNwK2vcsJlzehGkNnwinb_3x3VoQ

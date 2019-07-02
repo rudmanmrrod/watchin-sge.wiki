@@ -1,4 +1,5 @@
 * [Home](home)
 * [Español](es)
   * [Entrega #1](entrega-1)
+    * [Endpoinrs](endpoint)
 * [English](en)
