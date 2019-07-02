@@ -1,17 +1,17 @@
 # Servicios de autenticación y de usuario
 
-[Inicio de sesión JWT](endpoint_auth/create_jwt)
+[Inicio de sesión JWT](create_jwt)
 
-[Detalles de la cuenta](endpoint_auth/detail)
+[Detalles de la cuenta](detail)
 
-[Cambio de Contraseña](endpoint_auth/change_pass)
+[Cambio de Contraseña](change_pass)
 
-[Registro de usuario](endpoint_auth/register_user)
+[Registro de usuario](register_user)
 
-[Eliminar mi cuenta](endpoint_auth/delete_user)
+[Eliminar mi cuenta](delete_user)
 
-[Activar mi cuenta](endpoint_auth/activate_user)
+[Activar mi cuenta](activate_user)
 
-[Cambiar mi username](endpoint_auth/change_username)
+[Cambiar mi username](change_username)
 
-[Lista Usuarios](endpoint_auth/list_users)
+[Lista Usuarios](list_users)
