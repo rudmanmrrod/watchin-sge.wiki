@@ -60,55 +60,57 @@ Se listan todos los paises, estados, municipios y parroquias.
 
 ejemplo:
 
-{
-    "count": 1494,
-    "next": "http://localhost:8000/api/utils/sorter-location?page=2",
-    "previous": null,
-    "results": [
-        {
-            "pk": 714,
-            "name_sorter": "23 de Enero",
-            "fk_sorter": {
-                "id": 27,
-                "date_modification": "2018-10-10T16:24:03.597000Z",
-                "date_creation": "2018-10-10T16:24:03.597000Z",
-                "name_sorter": "Libertador",
-                "group_sorter": "MUNICIPALITY",
-                "status_sorter": true,
-                "fk_user_create": 1,
-                "fk_sorter": 11
+```
+    {
+        "count": 1494,
+        "next": "http://localhost:8000/api/utils/sorter-location?page=2",
+        "previous": null,
+        "results": [
+            {
+                "pk": 714,
+                "name_sorter": "23 de Enero",
+                "fk_sorter": {
+                    "id": 27,
+                    "date_modification": "2018-10-10T16:24:03.597000Z",
+                    "date_creation": "2018-10-10T16:24:03.597000Z",
+                    "name_sorter": "Libertador",
+                    "group_sorter": "MUNICIPALITY",
+                    "status_sorter": true,
+                    "fk_user_create": 1,
+                    "fk_sorter": 11
+                },
+                "group_sorter": "PARISH"
             },
-            "group_sorter": "PARISH"
-        },
-        {
-            "pk": 917,
-            "name_sorter": "Acequias",
-            "fk_sorter": {
-                "id": 184,
-                "date_modification": "2018-10-11T14:38:34.398000Z",
-                "date_creation": "2018-10-11T14:38:34.398000Z",
-                "name_sorter": "Campo Elías",
-                "group_sorter": "MUNICIPALITY",
-                "status_sorter": true,
-                "fk_user_create": 1,
-                "fk_sorter": 15
+            {
+                "pk": 917,
+                "name_sorter": "Acequias",
+                "fk_sorter": {
+                    "id": 184,
+                    "date_modification": "2018-10-11T14:38:34.398000Z",
+                    "date_creation": "2018-10-11T14:38:34.398000Z",
+                    "name_sorter": "Campo Elías",
+                    "group_sorter": "MUNICIPALITY",
+                    "status_sorter": true,
+                    "fk_user_create": 1,
+                    "fk_sorter": 15
+                },
+                "group_sorter": "PARISH"
             },
-            "group_sorter": "PARISH"
-        },
-        {
-            "pk": 202,
-            "name_sorter": "Acevedo",
-            "fk_sorter": {
-                "id": 16,
-                "date_modification": "2018-10-10T16:23:26.816000Z",
-                "date_creation": "2018-10-08T20:56:30.965000Z",
-                "name_sorter": "Miranda",
-                "group_sorter": "STATE",
-                "status_sorter": true,
-                "fk_user_create": 1,
-                "fk_sorter": 1
-            },
-            "group_sorter": "MUNICIPALITY"
-        }
-    ]
-}
+            {
+                "pk": 202,
+                "name_sorter": "Acevedo",
+                "fk_sorter": {
+                    "id": 16,
+                    "date_modification": "2018-10-10T16:23:26.816000Z",
+                    "date_creation": "2018-10-08T20:56:30.965000Z",
+                    "name_sorter": "Miranda",
+                    "group_sorter": "STATE",
+                    "status_sorter": true,
+                    "fk_user_create": 1,
+                    "fk_sorter": 1
+                },
+                "group_sorter": "MUNICIPALITY"
+            }
+        ]
+    }
+```
